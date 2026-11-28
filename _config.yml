@@ -2,8 +2,8 @@
 # サイトの基本設定
 title: "打田裕馬 | Engineer × PM × メンタルケア"
 description: "AI時代に生き残るエンジニアPMのポートフォリオ。技術×マネジメント×メンタルケアでキャリアを切り拓く。"
-url: "https://cto.uchida.link/"
-baseurl: "/wellness-uchida-link" # リポジトリ名に変更してください
+url: "https://cto.uchida.link"
+baseurl: "" # 独自ドメインなので空にする
 
 # プラグイン設定
 plugins:
@@ -15,6 +15,14 @@ exclude:
   - README.md
   - .gitignore
   - _config.yml
+  - CLAUDE.md
+  - SITE_DESIGN.md
+  - TOP_PAGE_DESIGN.md
+  - DESIGN_CONSTRAINTS.md
+  - docs/articles-direction.md
+  - package.json
+  - package-lock.json
+  - node_modules
 
 # 404エラーページ設定
 permalink: /:title/
