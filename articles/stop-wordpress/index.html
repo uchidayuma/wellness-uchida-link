@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WordPressはやめた方がいい？社長が年末年始に確認することと、静的サイトへの移し方 | 打田裕馬 — フラクショナルCTO</title>
+  <meta name="description" content="会社のホームページがWordPressなら、記事をHTMLに直接書く静的サイトへの移行をおすすめします。管理画面とデータベースがなくなり、書き換えられるおそれが下がります。社長が担当者に確認することと移し方を、元開発会社社長が説明します。" />
+  <link rel="canonical" href="https://cto.uchida.link/articles/stop-wordpress/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="WordPressはやめた方がいい？社長が年末年始に確認することと、静的サイトへの移し方" />
+  <meta property="og:description" content="まず会社のサイトがWordPressかを担当者に確認します。使っていたら、静的サイトに移します。" />
+  <meta property="og:url" content="https://cto.uchida.link/articles/stop-wordpress/" />
+  <meta property="og:image" content="https://i.ytimg.com/vi/f7jwT4oy2gs/maxresdefault.jpg" />
+  <meta name="theme-color" content="#fdfcf9" />
+  <link rel="icon" href="../../images/favicon.png" type="image/png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","y2ihwlw86z");</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8G766V3E9K"></script>
+  <script src="../../ga.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "WordPressはやめた方がいい？社長が年末年始に確認することと、静的サイトへの移し方",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
+    "author": {
+      "@type": "Person",
+      "name": "打田裕馬",
+      "alternateName": "Yuma Uchida",
+      "jobTitle": "フラクショナルCTO",
+      "description": "元システム開発会社社長。社内に技術の判断ができる人がいない会社に、フラクショナルCTOとして入っている。",
+      "url": "https://cto.uchida.link/",
+      "sameAs": ["https://www.youtube.com/@yumaapp", "https://www.youtube.com/@YumaUchidaFractionalCTO", "https://note.com/uchidayuma", "https://github.com/uchidayuma", "https://www.udemy.com/user/uchidayuma/"]
+    },
+    "mainEntityOfPage": "https://cto.uchida.link/articles/stop-wordpress/",
+    "video": {
+      "@type": "VideoObject",
+      "name": "WordPressって、やめた方がいい？｜年末年始に社長が確認したいこと、静的サイトへの移行",
+      "description": "会社のホームページを、WordPressで作っていませんか。年末年始に社長が確認したいことと、静的サイトへの移し方をお話しします。",
+      "thumbnailUrl": "https://i.ytimg.com/vi/f7jwT4oy2gs/maxresdefault.jpg",
+      "uploadDate": "2026-12-28T19:30:00+09:00",
+      "embedUrl": "https://www.youtube.com/embed/f7jwT4oy2gs"
+    }
+  }
+  </script>
+</head>
+
+<body class="page-article">
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container">
+      <a href="../../index.html" class="brand">
+        <span class="brand-name">打田裕馬</span>
+        <span class="brand-role">フラクショナルCTO</span>
+      </a>
+      <nav class="global-nav">
+        <a href="../index.html">記事一覧</a>
+        <a href="../../index.html">トップへ</a>
+        <a href="../../index.html#contact" class="btn">無料相談</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section">
+      <div class="container">
+        <article class="article">
+
+          <p class="article-kicker">社長のためのシステム開発 — セキュリティ</p>
+          <h1>WordPressはやめた方がいい？社長が年末年始に確認することと、静的サイトへの移し方</h1>
+          <p class="article-meta">2026年12月28日公開 ｜ 打田裕馬（元システム開発会社社長・フラクショナルCTO）｜ 動画 4分</p>
+
+          <div class="article-lead">
+            <p>会社のホームページがWordPressで作られていたら、静的サイトに移すことをおすすめします。</p>
+          </div>
+
+          <div class="article-video" data-video-id="f7jwT4oy2gs" data-title="WordPressって、やめた方がいい？｜年末年始に社長が確認したいこと、静的サイトへの移行" data-publish-at="2026-12-28T19:30:00+09:00"></div>
+          <p class="article-video-note">記事の内容は動画と同じです。</p>
+
+          <div class="article-body">
+
+            <p>
+              年末年始は、会社のセキュリティを見直すのによい時期です。<br />
+              今回はホームページの話をします。<br />
+              WordPressというサイト作りの道具をやめて、シンプルなHTMLのファイルだけで作る静的サイトに移す、という提案です。
+            </p>
+
+            <h2><span class="num">01</span>まず確認すること</h2>
+
+            <p>
+              会社のホームページに、WordPressが使われているかどうかを確認してください。<br />
+              社長が自分で調べる必要はありません。<br />
+              システムの担当者か、サイトを作った制作会社に聞けば分かります。
+            </p>
+
+            <h2><span class="num">02</span>WordPressと静的サイトの違い</h2>
+
+            <p>
+              違いは、データベースを使うかどうかです。<br />
+              データベースとは、記事やログインの情報をためておく仕組みのことです。
+            </p>
+            <p>
+              WordPressは、データベースと管理画面を使ってサイトを動かします。<br />
+              管理画面から記事を書けたり、細かい設定ができたりして、とても便利です。<br />
+              その反面、外から攻撃される入り口が増えます。
+            </p>
+            <p>
+              静的サイトは、データベースを使いません。<br />
+              HTMLというサイトを作るための言語で書いたファイルに、記事の中身をそのまま書き込みます。<br />
+              外から書き換える入り口がほとんどない仕組みになります。<br />
+              私も最近は、この作り方でサイトを作っています。
+            </p>
+
+            <h2><span class="num">03</span>WordPressで起きること</h2>
+
+            <p>
+              WordPressには、記事を管理する管理画面があり、担当者はそこにログインして記事を書きます。<br />
+              このログインの情報が盗まれると、サイトの中身を勝手に書き換えられるおそれがあります。
+            </p>
+            <p>
+              たとえば、会社のお知らせページに、身に覚えのない記事が投稿されることがあります。<br />
+              さらに悪用されると、会社の名前でお客さんに口座番号や認証番号を求める連絡が送られることにもつながりかねません。<br />
+              会社が出したつもりのない情報が、会社のサイトから出てしまいます。
+            </p>
+
+            <h2><span class="num">04</span>静的サイトのよいところ</h2>
+
+            <p>
+              書き換えられるおそれが大きく下がります。<br />
+              ログインする管理画面も、狙われるデータベースもないからです。
+            </p>
+            <p>
+              ページの表示も速くなります。<br />
+              今から新しくサイトを作るなら、AIを使ってHTMLに直接書いた静的サイトを作る方法をおすすめします。
+            </p>
+
+            <h2><span class="num">05</span>使っていたら、静的サイトに移す</h2>
+
+            <p>
+              担当者に確認してWordPressを使っていたら、WordPressをやめる方向で進めてください。<br />
+              移す先は、前の節で書いた静的サイトです。
+            </p>
+            <p>
+              難しい作業ではありません。<br />
+              社内のIT担当者か、サイトを作った制作会社に相談すれば、対応できる内容です。<br />
+              相談するときは、次の2点を伝えれば話が進みます。
+            </p>
+            <ul>
+              <li>今のサイトがWordPressかどうかを知りたい</li>
+              <li>WordPressなら、データベースを使わない静的サイトに移したい</li>
+            </ul>
+
+            <h2><span class="num">06</span>おすすめの置き場所はGitHub Pages</h2>
+
+            <p>
+              置き場所は、GitHub Pagesという仕組みが最もシンプルです。<br />
+              GitHubは、プログラムのファイルを置いておくクラウドのサービスです。<br />
+              そこにサイトの中身を書いたHTMLのファイルを置くと、そのままホームページとして公開できます。
+            </p>
+            <p>
+              今読んでいただいているこのサイトも、GitHub Pagesに置いた静的サイトです。
+            </p>
+
+            <h2><span class="num">07</span>脆弱性と関わらない運用にする</h2>
+
+            <p>
+              ホームページに限らず、プログラミング言語やWordPressのような仕組みには、脆弱性が見つかるものがたくさんあります。<br />
+              脆弱性とは、攻撃に使われてしまう弱いところのことです。
+            </p>
+            <p>
+              脆弱性は日々新しく見つかります。<br />
+              使い続けるなら、最新の情報を追い続ける必要があり、手間がかかります。<br />
+              だから、そもそも脆弱性と関わらずに済む作りで運用するのが一番です。<br />
+              記事の中身をHTMLに直接書く静的サイトは、その方法の1つです。
+            </p>
+
+            <h2><span class="num">08</span>まとめ</h2>
+            <ul>
+              <li>まず、会社のサイトがWordPressかどうかを担当者に確認する</li>
+              <li>WordPressは便利だが、管理画面とデータベースが攻撃の入り口になる</li>
+              <li>使っていたら、記事をHTMLに直接書く静的サイトに移す</li>
+              <li>静的サイトは書き換えられるおそれが下がり、表示も速くなる</li>
+              <li>置き場所のおすすめはGitHub Pages</li>
+            </ul>
+
+          </div>
+
+          <div class="article-action">
+            <p class="article-kicker">明日やること</p>
+            <p>
+              システムの担当者か、サイトを作った制作会社に、会社のホームページがWordPressで作られているかを聞いてください。
+            </p>
+            <div class="quote-block">
+              <p>
+                年末年始にサイトのセキュリティを見直したいので、教えてください。<br />
+                会社のホームページは、WordPressで作られていますか。<br />
+                WordPressの場合、データベースを使わない静的サイトに移すと、どのくらいの手間と費用がかかりますか。
+              </p>
+            </div>
+          </div>
+
+          <div class="article-next">
+            <div class="ruled-item">
+              <div>
+                <p class="ruled-item-num">移すかどうか、どう進めるかを自社だけでは決めきれないとき</p>
+                <h3>スポット相談 ¥30,000（60分）</h3>
+                <p>
+                  今のサイトの作りを確認し、静的サイトに移すかどうかと、移す手順を60分で整理します。<br />
+                  制作会社から返ってきた見積もりや回答も、この場で一緒に見ます。
+                </p>
+              </div>
+              <div>
+                <a href="../../index.html#pricing" class="btn">料金とプランの詳細</a>
+              </div>
+            </div>
+            <div class="ruled-item">
+              <div>
+                <p class="ruled-item-num">何から考えればいいか、まず話したいとき</p>
+                <h3>無料相談 30分</h3>
+                <p>営業はしません。課題と優先度を整理してお返しします。</p>
+              </div>
+              <div>
+                <a href="https://calendly.com/yumauchida/meet-with-me" target="_blank" rel="noopener" class="btn btn--ghost">30分の無料相談を予約</a>
+              </div>
+            </div>
+          </div>
+
+          <p class="article-note" style="margin-top: 3rem;">
+            システムの担当と権限を誰に持たせるかは、<a href="../no-owner-gets-breached/index.html">システムが突破される会社の共通点は、担当がいないこと</a>で書いています。<br />
+            外注先のセキュリティを確かめる方法は、<a href="../security-three-questions/index.html">社長が外注先に聞く3つの質問</a>で書いています。
+          </p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-name">打田裕馬</p>
+          <p class="footer-role">フラクショナルCTO</p>
+        </div>
+        <nav>
+          <a href="../../index.html">トップ</a>
+          <a href="../index.html">記事一覧</a>
+          <a href="../../tokushoho.html">特定商取引法に基づく表記</a>
+          <a href="https://www.youtube.com/@yumaapp" target="_blank">YouTube</a>
+          <a href="https://www.udemy.com/user/uchidayuma/" target="_blank">Udemy</a>
+          <a href="https://github.com/uchidayuma" target="_blank">GitHub</a>
+        </nav>
+      </div>
+      <p class="copyright">&copy; 2026 Yuma Uchida. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../article.js"></script>
+
+</body>
+</html>
